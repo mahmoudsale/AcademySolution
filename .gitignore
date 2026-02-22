@@ -1,0 +1,9 @@
+# Ignore Visual Studio cache
+.vs/
+
+# Ignore all bin and obj folders in all projects
+**/bin/
+**/obj/
+
+appsettings.json
+appsettings.Development.json
